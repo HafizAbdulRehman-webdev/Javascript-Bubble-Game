@@ -1,0 +1,74 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body,html{
+    width: 100%;
+    height: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(121, 181, 181);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#panel{
+    height: 90%;
+    width: 80%;
+    background-color: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+}
+#ptop{
+    width: 100%;
+    height: 20%;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.elem{
+    margin: 10px;
+    display: flex;
+    gap: 20px;
+}
+.box{
+    width: 30px;
+    height: 35px;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+#pbtm{
+    width: 100%;
+    height: 80%;
+    background-color: rgb(230, 230, 139);
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    
+    justify-content: center;
+    align-items: center;
+}
+.bubble{
+    width: 40px;
+    height: 40px;
+    background-color: #f88383;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin: 5px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+.bubble:hover{
+    background-color: #f64242;
+}
